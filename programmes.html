@@ -1,1 +1,491 @@
-ff
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Alfansay's proposed media programmes, creative productions, educational initiatives and community events.">
+  <title>Programmes & Initiatives | Alfansay</title>
+  <link rel="icon" href="images/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .programmes-hero {
+      padding: 85px 0 75px;
+      background: var(--off-white);
+      text-align: center;
+    }
+
+    .programmes-hero .hero-content {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .programmes-hero h1 {
+      color: var(--navy);
+      font-size: clamp(2.3rem, 5vw, 3.7rem);
+      line-height: 1.15;
+      margin: 15px 0 22px;
+    }
+
+    .programmes-hero p {
+      color: #626b78;
+      font-size: 1.08rem;
+      line-height: 1.8;
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .programmes-intro {
+      padding: 65px 0 35px;
+      text-align: center;
+    }
+
+    .programmes-intro p {
+      max-width: 780px;
+      margin: 18px auto 0;
+      color: #626b78;
+      line-height: 1.8;
+    }
+
+    .programme-section {
+      padding: 30px 0 80px;
+    }
+
+    .programme-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+      margin-top: 35px;
+    }
+
+    .programme-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .programme-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+      background: #f2f3f5;
+    }
+
+    .programme-card-content {
+      padding: 27px;
+    }
+
+    .programme-card .eyebrow {
+      margin-bottom: 10px;
+    }
+
+    .programme-card h3 {
+      color: var(--navy);
+      font-size: 1.4rem;
+      margin: 0 0 13px;
+    }
+
+    .programme-card p {
+      color: #626b78;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    .programme-highlight {
+      padding: 75px 0;
+      background: var(--off-white);
+    }
+
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .highlight-content h2 {
+      color: var(--navy);
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      margin: 12px 0 18px;
+    }
+
+    .highlight-content p {
+      color: #626b78;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    .highlight-content ul {
+      padding-left: 20px;
+      color: #4f5967;
+      line-height: 1.9;
+    }
+
+    .highlight-image {
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #f2f3f5;
+    }
+
+    .highlight-image img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .programme-approach {
+      padding: 75px 0;
+    }
+
+    .approach-heading {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 40px;
+    }
+
+    .approach-heading p {
+      color: #626b78;
+      line-height: 1.8;
+      margin-top: 15px;
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .approach-card {
+      padding: 27px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .approach-card h3 {
+      color: var(--navy);
+      margin-bottom: 12px;
+      font-size: 1.2rem;
+    }
+
+    .approach-card p {
+      color: #626b78;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    .programmes-cta {
+      padding: 75px 0;
+      background: var(--off-white);
+      text-align: center;
+    }
+
+    .programmes-cta .cta-content {
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .programmes-cta h2 {
+      color: var(--navy);
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      margin: 12px 0 15px;
+    }
+
+    .programmes-cta p {
+      color: #626b78;
+      line-height: 1.8;
+      margin-bottom: 25px;
+    }
+
+    @media (max-width: 768px) {
+      .programmes-hero {
+        padding: 60px 0 50px;
+      }
+
+      .programme-grid,
+      .highlight-grid,
+      .approach-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .programme-card img {
+        height: 220px;
+      }
+
+      .highlight-image img {
+        height: 260px;
+      }
+
+      .programme-section,
+      .programme-approach {
+        padding-bottom: 55px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Shared Header -->
+  <div id="site-header"></div>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="programmes-hero">
+      <div class="container hero-content">
+        <span class="eyebrow">PROGRAMMES & INITIATIVES</span>
+        <h1>Creative Ideas. Meaningful Programmes. Real Connections.</h1>
+        <p>
+          Alfansay aims to develop engaging media programmes, promotional
+          initiatives, educational activities and community events that
+          connect businesses, audiences and organisations.
+        </p>
+      </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="programmes-intro">
+      <div class="container">
+        <span class="eyebrow">WHAT WE ENVISION</span>
+        <h2 class="section-title">More Than Advertising</h2>
+        <p>
+          We believe advertising can become more engaging when it is connected
+          with useful content, entertainment, education and community
+          participation. Our programme concepts are designed to create
+          opportunities for brands to communicate with audiences in more
+          meaningful ways.
+        </p>
+      </div>
+    </section>
+
+    <!-- Programme Categories -->
+    <section class="programme-section">
+      <div class="container">
+
+        <div class="section-title" style="text-align:center;">
+          Programme Concepts
+        </div>
+
+        <div class="programme-grid">
+
+          <!-- 1 -->
+          <article class="programme-card">
+            <img src="images/programme-talkshows.webp"
+                 alt="Talk shows and interview programmes"
+                 loading="lazy">
+            <div class="programme-card-content">
+              <span class="eyebrow">MEDIA & CONVERSATIONS</span>
+              <h3>Talk Shows & Interviews</h3>
+              <p>
+                Conversations with entrepreneurs, professionals, educators,
+                creators and community personalities. These formats can
+                highlight experiences, ideas, business journeys and useful
+                insights while creating opportunities for relevant sponsors.
+              </p>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="programme-card">
+            <img src="images/programme-entertainment.webp"
+                 alt="Entertainment and creative video programmes"
+                 loading="lazy">
+            <div class="programme-card-content">
+              <span class="eyebrow">ENTERTAINMENT & STORYTELLING</span>
+              <h3>Creative Shows & Short Series</h3>
+              <p>
+                Concept-based entertainment, short sitcoms, social stories
+                and digital video series. Creative storytelling can help
+                brands become part of engaging content rather than relying
+                only on conventional advertisements.
+              </p>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="programme-card">
+            <img src="images/programme-business.webp"
+                 alt="Business features and entrepreneur stories"
+                 loading="lazy">
+            <div class="programme-card-content">
+              <span class="eyebrow">BUSINESS & BRAND STORIES</span>
+              <h3>Business & Brand Features</h3>
+              <p>
+                Promotional features showcasing local businesses, products,
+                services, entrepreneurs and emerging brands. These may
+                include business profiles, product demonstrations,
+                behind-the-scenes stories and sponsored features.
+              </p>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="programme-card">
+            <img src="images/programme-education.webp"
+                 alt="Educational workshops and learning activities"
+                 loading="lazy">
+            <div class="programme-card-content">
+              <span class="eyebrow">EDUCATION & LEARNING</span>
+              <h3>Educational Programmes</h3>
+              <p>
+                Learning activities, awareness sessions, skill-based
+                initiatives and educational content for students, parents,
+                teachers and young professionals, including technology
+                and future-skills themes.
+              </p>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="programme-card">
+            <img src="images/programme-competitions.webp"
+                 alt="Student competitions and creative challenges"
+                 loading="lazy">
+            <div class="programme-card-content">
+              <span class="eyebrow">TALENT & PARTICIPATION</span>
+              <h3>Competitions & Challenges</h3>
+              <p>
+                Creative competitions, school challenges, innovation
+                activities and talent showcases that encourage participation,
+                learning and healthy competition. Opportunities may include
+                sponsorships, prizes and brand partnerships.
+              </p>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="programme-card">
+            <img src="images/programme-community.webp"
+                 alt="Community events and local engagement"
+                 loading="lazy">
+            <div class="programme-card-content">
+              <span class="eyebrow">COMMUNITY & EVENTS</span>
+              <h3>Community Events & Campaigns</h3>
+              <p>
+                Local engagement initiatives, awareness campaigns, public
+                activities and themed events that bring people, businesses
+                and organisations together around shared interests.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Initiative -->
+    <section class="programme-highlight">
+      <div class="container highlight-grid">
+
+        <div class="highlight-content">
+          <span class="eyebrow">FUTURE GENERATIONS</span>
+          <h2>Inspiring Learning Through Technology</h2>
+          <p>
+            One area of particular interest is the development of educational
+            activities that introduce young people to emerging technologies
+            and practical skills.
+          </p>
+          <p>
+            Through our AI & Robotics Club platform, we see opportunities
+            for school activities, robotics demonstrations, student
+            competitions, workshops and technology-focused events.
+          </p>
+          <ul>
+            <li>AI and robotics learning activities</li>
+            <li>School-level competitions and challenges</li>
+            <li>Practical demonstrations and workshops</li>
+            <li>Educational partnerships and sponsorships</li>
+          </ul>
+          <a href="https://aiandroboticsclub.com/"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-primary">
+            Explore AI & Robotics Club
+          </a>
+        </div>
+
+        <div class="highlight-image">
+          <img src="images/events-competitions.webp"
+               alt="Students participating in technology and robotics activities"
+               loading="lazy">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- How We Work -->
+    <section class="programme-approach">
+      <div class="container">
+
+        <div class="approach-heading">
+          <span class="eyebrow">OUR APPROACH</span>
+          <h2 class="section-title">From Concept to Campaign</h2>
+          <p>
+            Every programme can be developed around a specific audience,
+            purpose and partnership model. Our approach connects creative
+            planning with content production and promotional opportunities.
+          </p>
+        </div>
+
+        <div class="approach-grid">
+
+          <div class="approach-card">
+            <h3>01. Concept & Planning</h3>
+            <p>
+              Define the programme idea, target audience, objectives,
+              format and potential partners.
+            </p>
+          </div>
+
+          <div class="approach-card">
+            <h3>02. Production & Execution</h3>
+            <p>
+              Develop the content, coordinate participants, manage creative
+              production and organise the required activities.
+            </p>
+          </div>
+
+          <div class="approach-card">
+            <h3>03. Promotion & Reach</h3>
+            <p>
+              Support the initiative through digital platforms, media
+              distribution, promotional campaigns and brand collaborations.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="programmes-cta">
+      <div class="container cta-content">
+        <span class="eyebrow">PARTNERSHIPS & SPONSORSHIPS</span>
+        <h2>Have an Idea for a Programme?</h2>
+        <p>
+          Whether you are a business looking for a creative promotional
+          opportunity, an organisation planning an initiative, or a brand
+          interested in sponsorship, we would be happy to discuss your idea.
+        </p>
+        <a href="contact.html" class="btn btn-primary">
+          Discuss a Programme
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <div id="site-footer"></div>
+
+  <script src="header.js" defer></script>
+  <script src="footer.js" defer></script>
+
+</body>
+</html>
+```

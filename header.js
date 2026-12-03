@@ -1,4 +1,3 @@
-```javascript
 /* ========================================
    ALFANSAY - HEADER
 ======================================== */
@@ -77,4 +76,4 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
-```
+

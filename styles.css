@@ -1002,9 +1002,7 @@ h2 { font-size: clamp(30px, 3.7vw, 46px); }
     transform: translateY(-5px);
     box-shadow: 0 20px 42px rgba(20,36,58,.14);
 }
-.programme-card::before {
-    background: linear-gradient(0deg, rgba(10,20,35,.96), rgba(10,20,35,.12));
-}
+
 .programme-content { max-width: 520px; }
 .programme-card p { line-height: 1.7; }
 

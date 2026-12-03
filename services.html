@@ -1,1 +1,438 @@
-ff
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Alfansay's digital marketing, media production, advertising publications, events, brand partnerships and business growth services.">
+  <title>Our Services | Alfansay</title>
+  <link rel="icon" href="images/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* Services Page */
+
+    .services-hero {
+      padding: 85px 0 75px;
+      background: var(--off-white);
+      text-align: center;
+    }
+
+    .services-hero .hero-content {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .services-hero h1 {
+      color: var(--navy);
+      font-size: clamp(2.3rem, 5vw, 3.7rem);
+      line-height: 1.15;
+      margin: 15px 0 22px;
+    }
+
+    .services-hero p {
+      color: #626b78;
+      font-size: 1.08rem;
+      line-height: 1.8;
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .services-intro {
+      padding: 65px 0 30px;
+      text-align: center;
+    }
+
+    .services-intro p {
+      max-width: 800px;
+      margin: 18px auto 0;
+      color: #626b78;
+      line-height: 1.8;
+    }
+
+    .services-list {
+      padding: 30px 0 80px;
+    }
+
+    .service-detail {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 45px;
+      align-items: center;
+      padding: 42px;
+      margin-bottom: 32px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .service-detail.reverse .service-image {
+      order: 2;
+    }
+
+    .service-image {
+      min-height: 300px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #f2f3f5;
+    }
+
+    .service-image img {
+      width: 100%;
+      height: 100%;
+      min-height: 300px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .service-content .eyebrow {
+      margin-bottom: 12px;
+    }
+
+    .service-content h2 {
+      color: var(--navy);
+      font-size: 1.9rem;
+      line-height: 1.25;
+      margin: 0 0 15px;
+    }
+
+    .service-content p {
+      color: #626b78;
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+
+    .service-content ul {
+      padding-left: 20px;
+      margin: 15px 0 0;
+      color: #4f5967;
+      line-height: 1.9;
+    }
+
+    .service-note {
+      padding: 70px 0;
+      background: var(--off-white);
+    }
+
+    .service-note-inner {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .service-note h2 {
+      color: var(--navy);
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      margin: 12px 0 18px;
+    }
+
+    .service-note p {
+      color: #626b78;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    .services-cta {
+      padding: 75px 0;
+      text-align: center;
+    }
+
+    .services-cta .cta-content {
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .services-cta h2 {
+      color: var(--navy);
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      margin: 12px 0 15px;
+    }
+
+    .services-cta p {
+      color: #626b78;
+      line-height: 1.8;
+      margin-bottom: 25px;
+    }
+
+    @media (max-width: 768px) {
+      .services-hero {
+        padding: 60px 0 50px;
+      }
+
+      .service-detail {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 25px;
+      }
+
+      .service-detail.reverse .service-image {
+        order: 0;
+      }
+
+      .service-image,
+      .service-image img {
+        min-height: 230px;
+      }
+
+      .service-content h2 {
+        font-size: 1.65rem;
+      }
+
+      .services-list {
+        padding-bottom: 55px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Shared Header -->
+  <div id="site-header"></div>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="services-hero">
+      <div class="container hero-content">
+        <span class="eyebrow">WHAT WE DO</span>
+        <h1>Integrated Advertising, Media & Business Growth Services</h1>
+        <p>
+          We bring together digital marketing, creative media, advertising,
+          events and strategic promotion to help businesses build visibility,
+          connect with customers and grow their brands.
+        </p>
+      </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="services-intro">
+      <div class="container">
+        <span class="eyebrow">OUR SERVICES</span>
+        <h2 class="section-title">One Partner. Multiple Growth Channels.</h2>
+        <p>
+          Modern businesses need more than occasional advertising. They need
+          consistent communication, compelling content, relevant audience
+          engagement and a clear marketing direction. Alfansay aims to bring
+          these elements together through an integrated approach.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services-list">
+      <div class="container">
+
+        <!-- 1 Digital Marketing -->
+        <article class="service-detail">
+          <div class="service-image">
+            <img src="images/digital-marketing.webp"
+                 alt="Digital marketing and social media campaign"
+                 loading="lazy">
+          </div>
+
+          <div class="service-content">
+            <span class="eyebrow">01 / DIGITAL PRESENCE</span>
+            <h2>Digital Marketing & Social Media Management</h2>
+            <p>
+              Build a stronger digital presence through planned campaigns,
+              engaging content and consistent communication across relevant
+              online platforms.
+            </p>
+            <ul>
+              <li>Facebook, Instagram and TikTok marketing</li>
+              <li>YouTube channel promotion and video campaigns</li>
+              <li>Google advertising and online visibility</li>
+              <li>Social media content planning and management</li>
+              <li>Paid advertising campaign management</li>
+              <li>Audience engagement and campaign reporting</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 2 Media Production -->
+        <article class="service-detail reverse">
+          <div class="service-image">
+            <img src="images/media-production.webp"
+                 alt="Creative media and video production"
+                 loading="lazy">
+          </div>
+
+          <div class="service-content">
+            <span class="eyebrow">02 / CREATIVE PRODUCTION</span>
+            <h2>Media Production & Content Creation</h2>
+            <p>
+              Turn ideas, products and business stories into engaging visual
+              content designed for digital platforms and promotional campaigns.
+            </p>
+            <ul>
+              <li>Promotional and corporate videos</li>
+              <li>Product photography and video features</li>
+              <li>Interviews and business stories</li>
+              <li>Talk shows and sponsored content</li>
+              <li>Short-form videos and creative campaigns</li>
+              <li>Content production for social media platforms</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 3 Advertising Publications -->
+        <article class="service-detail">
+          <div class="service-image">
+            <img src="images/advertising-publications.webp"
+                 alt="Printed advertising publication and local business gazette"
+                 loading="lazy">
+          </div>
+
+          <div class="service-content">
+            <span class="eyebrow">03 / LOCAL ADVERTISING</span>
+            <h2>Advertising Publications & Local Media</h2>
+            <p>
+              Connect businesses with local audiences through planned
+              advertising publications and community-focused media
+              distribution.
+            </p>
+            <ul>
+              <li>Local advertising gazettes</li>
+              <li>Business and product advertisements</li>
+              <li>Sponsored articles and business features</li>
+              <li>Promotional offers and campaign announcements</li>
+              <li>Local distribution and targeted outreach</li>
+              <li>Combined print and digital advertising opportunities</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 4 Events -->
+        <article class="service-detail reverse">
+          <div class="service-image">
+            <img src="images/events-competitions.webp"
+                 alt="Educational event and student competition"
+                 loading="lazy">
+          </div>
+
+          <div class="service-content">
+            <span class="eyebrow">04 / EVENTS & ENGAGEMENT</span>
+            <h2>Events, Competitions & Community Activities</h2>
+            <p>
+              Develop experiences that bring people, brands, schools and
+              communities together through meaningful activities and
+              interactive campaigns.
+            </p>
+            <ul>
+              <li>Educational and school events</li>
+              <li>Student competitions and creative challenges</li>
+              <li>Technology and innovation activities</li>
+              <li>Brand activations and promotional events</li>
+              <li>Community engagement campaigns</li>
+              <li>Event promotion and sponsorship coordination</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 5 Brand Partnerships -->
+        <article class="service-detail">
+          <div class="service-image">
+            <img src="images/brand-partnerships.webp"
+                 alt="Brand partnership and collaborative marketing"
+                 loading="lazy">
+          </div>
+
+          <div class="service-content">
+            <span class="eyebrow">05 / COLLABORATION</span>
+            <h2>Brand Partnerships & Sponsorships</h2>
+            <p>
+              Create opportunities for businesses to connect with relevant
+              audiences through content partnerships, sponsored initiatives
+              and collaborative promotional activities.
+            </p>
+            <ul>
+              <li>Sponsored media programmes and content</li>
+              <li>Brand placement and product integration</li>
+              <li>Influencer and creator collaborations</li>
+              <li>Event and competition sponsorships</li>
+              <li>Cross-platform promotional campaigns</li>
+              <li>Strategic brand collaboration opportunities</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 6 Business Growth -->
+        <article class="service-detail reverse">
+          <div class="service-image">
+            <img src="images/business-growth.webp"
+                 alt="Business strategy and marketing growth planning"
+                 loading="lazy">
+          </div>
+
+          <div class="service-content">
+            <span class="eyebrow">06 / STRATEGY & GROWTH</span>
+            <h2>Branding, Marketing Strategy & Business Growth</h2>
+            <p>
+              Help businesses establish a clearer market position, develop
+              their marketing direction and identify practical ways to reach
+              customers and build stronger brands.
+            </p>
+            <ul>
+              <li>Brand positioning and identity direction</li>
+              <li>Marketing strategy and campaign planning</li>
+              <li>Product and service launch campaigns</li>
+              <li>Customer acquisition initiatives</li>
+              <li>Business promotion and market development</li>
+              <li>Integrated advertising and growth planning</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Integrated Model -->
+    <section class="service-note">
+      <div class="container service-note-inner">
+        <span class="eyebrow">THE ALFANSAY APPROACH</span>
+        <h2>Connected Services. A More Complete Strategy.</h2>
+        <p>
+          A business may need only one service, or a combination of several.
+          For example, a product launch can bring together brand positioning,
+          video production, social media campaigns, local advertising and
+          sponsored content.
+        </p>
+        <p>
+          Our goal is to coordinate these activities into a connected
+          promotional strategy rather than treating every marketing channel
+          as an isolated activity.
+        </p>
+        <a href="about.html" class="btn btn-primary">
+          Learn About Alfansay
+        </a>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="services-cta">
+      <div class="container cta-content">
+        <span class="eyebrow">LET'S WORK TOGETHER</span>
+        <h2>Ready to Promote Your Business?</h2>
+        <p>
+          Tell us about your business, product or marketing objectives.
+          We can discuss the right combination of services for your needs.
+        </p>
+        <a href="contact.html" class="btn btn-primary">
+          Discuss Your Project
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <div id="site-footer"></div>
+
+  <script src="header.js" defer></script>
+  <script src="footer.js" defer></script>
+
+</body>
+</html>
+```

@@ -358,16 +358,7 @@ p {
     position: relative;
 }
 
-.programme-card::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-        0deg,
-        rgba(10,20,35,0.98),
-        rgba(10,20,35,0.25)
-    );
-}
+
 
 .programme-content {
     position: relative;

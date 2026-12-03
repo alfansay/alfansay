@@ -1,4 +1,4 @@
-
+```javascript
 /* ========================================
    ALFANSAY - HEADER
 ======================================== */
@@ -27,15 +27,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 <nav class="nav-menu" id="main-navigation">
 
-                    <a href="#home" class="nav-link">Home</a>
+                    <a href="index.html" class="nav-link">Home</a>
 
-                    <a href="#services" class="nav-link">Services</a>
+                    <a href="services.html" class="nav-link">Services</a>
 
-                    <a href="#programmes" class="nav-link">Programmes</a>
+                    <a href="programmes.html" class="nav-link">Programmes</a>
 
-                    <a href="#platforms" class="nav-link">Our Platforms</a>
+                    <a href="platforms.html" class="nav-link">Our Platforms</a>
 
-                    <a href="#contact" class="nav-link nav-contact">
+                    <a href="about.html" class="nav-link">About Us</a>
+
+                    <a href="contact.html" class="nav-link nav-contact">
                         Contact Us
                     </a>
 
@@ -48,6 +50,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const menuToggle = document.getElementById("menu-toggle");
     const navigation = document.getElementById("main-navigation");
 
+    // Mobile menu toggle
     menuToggle.addEventListener("click", function () {
 
         const isOpen = navigation.classList.toggle("active");
@@ -59,7 +62,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     // Close mobile menu after selecting a link
-    document.querySelectorAll(".nav-link").forEach(function (link) {
+    navigation.querySelectorAll(".nav-link").forEach(function (link) {
 
         link.addEventListener("click", function () {
 
@@ -74,4 +77,4 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
-
+```
